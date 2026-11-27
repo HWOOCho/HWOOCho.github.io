@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markerless Mobile AR Platform</title>
+<meta name="description" content="Hyunwoo Cho — XR / HCI researcher working on remote collaboration across time and space in extended reality.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{opacity:0.85}
+.doc h2{margin:48px 0 12px;font-family:Montserrat,sans-serif;font-size:24px;line-height:1.35;font-weight:700;color:#1A2333}
+.doc h3{margin:24px 0 6px;font-size:17px;font-weight:700;color:#1A2333}
+.doc p{margin:0 0 14px;font-size:16px;line-height:1.75;color:#2A3445}
+.doc ul{margin:0 0 14px;padding-left:22px;font-size:16px;line-height:1.7;color:#2A3445}
+.doc li{margin:3px 0}
+.doc figure{margin:24px 0}
+.doc figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #E3E8EF;background:#F4F6F9;box-sizing:border-box}
+.doc figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:#5A6578}
+.deco{position:absolute;pointer-events:none}
+.deco-wide{display:none}
+.deco-xwide{display:none}
+@media (min-width:1180px){.deco-wide{display:block}}
+@media (min-width:1800px){.deco-xwide{display:block}}
+</style>
+
+<style>img{max-width:100%}</style>
+</head>
+<body>
+
+<div style="min-height: 100vh; background: #FFFFFF; color: #1A2333; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+<header style="background: #0F1B2D; border-bottom: 1px solid #22324A">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 32px; min-height: 68px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="index.html" style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF; text-decoration: none">Hyunwoo Cho</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px; font-size: 15px; font-weight: 500">
+<a href="index.html" style="padding: 10px 14px; color: #C9D4E3; text-decoration: none">Home</a>
+<a href="research.html" style="padding: 10px 14px; color: #FFFFFF; text-decoration: none; border-bottom: 2px solid #7FDBE6">Research</a>
+<a href="publications.html" style="padding: 10px 14px; color: #C9D4E3; text-decoration: none">Publications</a>
+<a href="files/Hyunwoo_Cho_CV.pdf" style="padding: 10px 14px; color: #C9D4E3; text-decoration: none">CV</a>
+</nav>
+</div>
+</header>
+<section style="background: #0F1B2D; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 36px 32px 48px">
+<a href="research.html" style="display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 8px; font-size: 14px; font-weight: 500; color: #7FDBE6; text-decoration: none">← All research</a>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #7FDBE6">ETRI · March 2012 – December 2016</p>
+<h1 style="margin: 0; max-width: 920px; font-family: Montserrat, sans-serif; font-size: 38px; line-height: 1.2; font-weight: 800">Markerless Mobile AR Platform</h1>
+<p style="margin: 16px 0 0; max-width: 760px; font-size: 20px; line-height: 1.5; color: #FFFFFF">Point a phone at a textbook page and the page comes alive in AR.</p>
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">Mobile AR</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">Markerless tracking</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">ORB / LSH</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">Unity3D plugin</span></div>
+</div>
+</section>
+<section aria-label="At a glance" style="background: #F4F6F9; border-bottom: 1px solid #E3E8EF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><div style="flex: 1 1 220px; min-width: 0; padding: 16px 18px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E8EF; border-radius: 12px"><p style="margin: 0 0 10px"><span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #0B6A731F; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #0B6A73">Role</span></p><p style="margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; color: #1A2333">Project manager, System engineer</p></div><div style="flex: 1 1 220px; min-width: 0; padding: 16px 18px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E8EF; border-radius: 12px"><p style="margin: 0 0 10px"><span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #0B6A731F; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #0B6A73">Period</span></p><p style="margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; color: #1A2333">2012 – 2016</p></div><div style="flex: 1 1 220px; min-width: 0; padding: 16px 18px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E8EF; border-radius: 12px"><p style="margin: 0 0 10px"><span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #0B6A731F; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #0B6A73">Tech</span></p><p style="margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; color: #1A2333">ORB · multi-probe LSH · Unity3D</p></div></div>
+<div style="padding: 18px 20px 20px; background: #FFFFFF; border: 1px solid #E3E8EF; border-radius: 12px"><p style="margin: 0 0 10px"><span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #0B6A731F; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #0B6A73">Outcome</span></p><p style="margin: 0; font-size: 15px; font-weight: 600; line-height: 1.5; color: #1A2333">Real-time recognition of 1,000 planar targets on mobile</p></div>
+</div>
+</section>
+<main class="doc" style="max-width: 880px; margin: 0 auto; padding: 40px 32px 80px; box-sizing: border-box">
+<figure style="margin: 0 0 8px; display: flex; justify-content: center; background: #F4F6F9; border-radius: 12px; overflow: hidden"><img src="img/home-10.jpg" alt="Markerless Mobile AR Platform" style="display: block; width: auto; max-width: 100%; max-height: 460px; height: auto; border: none; border-radius: 0"></figure>
+<h2><span style="color: #0B6A73; margin-right: 10px">01</span>Overview</h2>
+<p>Augmenting 3D objects, movie clips or sounds on printed pages gives learners a better understanding of the content and a stronger visual impression. But recognizing many pages in real time is hard on mobile devices with little computing power.</p>
+<p>This platform combines a fast markerless recognition and tracking engine based on binary descriptors with a Unity3D authoring tool, so a large set of textbook pages can be turned into AR content.</p>
+<h2><span style="color: #0B6A73; margin-right: 10px">02</span>Highlights</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px"><div style="flex: 1 1 220px; min-width: 0; padding: 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; background: #FFFFFF"><p style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 700; color: #0B6A73">01</p><p style="margin: 0 0 6px; font-size: 16px; font-weight: 700; line-height: 1.4; color: #1A2333">Large-scale recognition</p><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3A4556">Recognizes and tracks a large number of pages (1,000 planar targets) in real time, even on low-power mobile devices.</p></div><div style="flex: 1 1 220px; min-width: 0; padding: 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; background: #FFFFFF"><p style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 700; color: #0B6A73">02</p><p style="margin: 0 0 6px; font-size: 16px; font-weight: 700; line-height: 1.4; color: #1A2333">Fast binary matching</p><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3A4556">ORB features with multi-probe LSH and bin-based spatial locality, from coarse to fine matching.</p></div><div style="flex: 1 1 220px; min-width: 0; padding: 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; background: #FFFFFF"><p style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 700; color: #0B6A73">03</p><p style="margin: 0 0 6px; font-size: 16px; font-weight: 700; line-height: 1.4; color: #1A2333">Authoring tool</p><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3A4556">A Unity3D plugin for making AR learning content with 2D/3D objects, images and videos.</p></div></div>
+<h2><span style="color: #0B6A73; margin-right: 10px">03</span>How it works</h2>
+<figure><img src="img/arplat-0.jpg" alt="Platform overview: textbook, authoring tool, AR contents and AR client on a Unity 3D rendering engine"><figcaption>Platform overview: textbook, authoring tool, AR contents and AR client on a Unity 3D rendering engine</figcaption></figure>
+<ul>
+<li>Extract and train the features of each object (textbook page).</li>
+<li>Produce AR learning contents with the authoring tool and save them as XML.</li>
+<li>Capture a page with the camera and recognize its ID (page) and 3D pose.</li>
+<li>Augment the AR contents that belong to the recognized page.</li>
+</ul>
+<h2><span style="color: #0B6A73; margin-right: 10px">04</span>Demo</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 8px">
+<a href="https://www.youtube.com/watch?v=KZzryKZ-0OA" style="flex: 1 1 360px; min-width: 0; position: relative; display: block; overflow: hidden; border-radius: 10px; background: #000000; text-decoration: none; color: #FFFFFF"><img src="img/yt-kzzrykz-0oa.jpg" alt="Random forest vs binary feature" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000000"><span style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" style="flex: none"><circle cx="32" cy="32" r="31" fill="rgba(15, 27, 45, 0.72)" stroke="#FFFFFF" stroke-width="2"></circle><path d="M26 20 L45 32 L26 44 Z" fill="#FFFFFF"></path></svg></span><span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px; background: rgba(15, 27, 45, 0.78); font-size: 14px; font-weight: 600">Random forest vs binary feature</span></a>
+<a href="https://www.youtube.com/watch?v=ABAM5f5OpEc" style="flex: 1 1 360px; min-width: 0; position: relative; display: block; overflow: hidden; border-radius: 10px; background: #000000; text-decoration: none; color: #FFFFFF"><img src="img/yt-abam5f5opec.jpg" alt="AR textbook demo" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000000"><span style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" style="flex: none"><circle cx="32" cy="32" r="31" fill="rgba(15, 27, 45, 0.72)" stroke="#FFFFFF" stroke-width="2"></circle><path d="M26 20 L45 32 L26 44 Z" fill="#FFFFFF"></path></svg></span><span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px; background: rgba(15, 27, 45, 0.78); font-size: 14px; font-weight: 600">AR textbook demo</span></a>
+</div>
+<h2><span style="color: #0B6A73; margin-right: 10px">05</span>Results &amp; impact</h2>
+<ul>
+<li>Real-time recognition of 1,000 planar targets using a binary descriptor.</li>
+<li>A full pipeline from content authoring to the AR client, integrated with Unity3D.</li>
+</ul>
+<h2><span style="color: #0B6A73; margin-right: 10px">06</span>My role</h2>
+<div style="padding: 24px 28px; border-radius: 12px; background: #F4F6F9; border: 1px solid #E3E8EF"><p style="margin: 0; font-size: 17px; font-weight: 700; color: #1A2333">Project manager, System engineer</p><p style="margin: 4px 0 0; font-size: 16px; color: #2A3445">Contributor of the idea suggestion; implemented the mobile version of the AR platform</p></div>
+<h2><span style="color: #0B6A73; margin-right: 10px">07</span>Gallery</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px"><figure style="flex: 1 1 360px; min-width: 0; margin: 0"><img src="img/arplat-1.jpg" alt="Recognition and tracking steps, from dense keypoint extraction to bi-directional matching"><figcaption>Recognition and tracking steps, from dense keypoint extraction to bi-directional matching</figcaption></figure><figure style="flex: 1 1 360px; min-width: 0; margin: 0"><img src="img/arplat-2.jpg" alt="AR authoring tool as a Unity3D plugin"><figcaption>AR authoring tool as a Unity3D plugin</figcaption></figure></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 56px"><a href="indoor-3d-ar.html" style="flex: 1 1 260px; min-width: 0; display: block; padding: 16px 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; text-decoration: none; text-align: left; color: #1A2333"><span style="display: block; font-size: 13px; font-weight: 600; color: #0B6A73">← Previous project</span><span style="display: block; margin-top: 4px; font-size: 16px; font-weight: 700">Indoor 3D AR (2014–2016)</span></a><a href="ar-authoring.html" style="flex: 1 1 260px; min-width: 0; display: block; padding: 16px 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; text-decoration: none; text-align: right; color: #1A2333"><span style="display: block; font-size: 13px; font-weight: 600; color: #0B6A73">Next project →</span><span style="display: block; margin-top: 4px; font-size: 16px; font-weight: 700">AR Authoring (2011)</span></a></div>
+</main>
+<footer style="background: #0F1B2D; color: #C9D4E3; padding: 40px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px">
+<span><strong style="color: #FFFFFF">Hyunwoo Cho</strong> · XR / HCI Researcher · <a href="mailto:hyunwoo.cho@adelaide.edu.au" style="color: #C9D4E3">hyunwoo.cho@adelaide.edu.au</a> · <a href="mailto:nonoriri86@gmail.com" style="color: #C9D4E3">nonoriri86@gmail.com</a></span>
+<span>Last updated: November 2026</span>
+</div>
+</footer>
+</div>
+</body>
+</html>

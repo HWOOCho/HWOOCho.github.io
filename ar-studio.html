@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARStudio: Real-time Interactive AR System for Broadcasting</title>
+<meta name="description" content="Hyunwoo Cho — XR / HCI researcher working on remote collaboration across time and space in extended reality.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{opacity:0.85}
+.doc h2{margin:48px 0 12px;font-family:Montserrat,sans-serif;font-size:24px;line-height:1.35;font-weight:700;color:#1A2333}
+.doc h3{margin:24px 0 6px;font-size:17px;font-weight:700;color:#1A2333}
+.doc p{margin:0 0 14px;font-size:16px;line-height:1.75;color:#2A3445}
+.doc ul{margin:0 0 14px;padding-left:22px;font-size:16px;line-height:1.7;color:#2A3445}
+.doc li{margin:3px 0}
+.doc figure{margin:24px 0}
+.doc figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #E3E8EF;background:#F4F6F9;box-sizing:border-box}
+.doc figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:#5A6578}
+.deco{position:absolute;pointer-events:none}
+.deco-wide{display:none}
+.deco-xwide{display:none}
+@media (min-width:1180px){.deco-wide{display:block}}
+@media (min-width:1800px){.deco-xwide{display:block}}
+</style>
+
+<style>img{max-width:100%}</style>
+</head>
+<body>
+
+<div style="min-height: 100vh; background: #FFFFFF; color: #1A2333; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+<header style="background: #0F1B2D; border-bottom: 1px solid #22324A">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 32px; min-height: 68px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="index.html" style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF; text-decoration: none">Hyunwoo Cho</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px; font-size: 15px; font-weight: 500">
+<a href="index.html" style="padding: 10px 14px; color: #C9D4E3; text-decoration: none">Home</a>
+<a href="research.html" style="padding: 10px 14px; color: #FFFFFF; text-decoration: none; border-bottom: 2px solid #7FDBE6">Research</a>
+<a href="publications.html" style="padding: 10px 14px; color: #C9D4E3; text-decoration: none">Publications</a>
+<a href="files/Hyunwoo_Cho_CV.pdf" style="padding: 10px 14px; color: #C9D4E3; text-decoration: none">CV</a>
+</nav>
+</div>
+</header>
+<section style="background: #0F1B2D; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 36px 32px 48px">
+<a href="research.html" style="display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 8px; font-size: 14px; font-weight: 500; color: #7FDBE6; text-decoration: none">← All research</a>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #7FDBE6">ETRI · March 2014 – October 2017</p>
+<h1 style="margin: 0; max-width: 920px; font-family: Montserrat, sans-serif; font-size: 38px; line-height: 1.2; font-weight: 800">ARStudio: Real-time Interactive AR System for Broadcasting</h1>
+<p style="margin: 16px 0 0; max-width: 760px; font-size: 20px; line-height: 1.5; color: #FFFFFF">Interactive 3D AR content on live TV, aired on Korea’s national broadcaster EBS.</p>
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">Augmented reality</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">Broadcasting</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">RGB-D cameras</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">Calibration</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; border: 1px solid #4A5D7A; font-size: 13px; color: #C9D4E3">Gesture interaction</span></div>
+</div>
+</section>
+<section aria-label="At a glance" style="background: #F4F6F9; border-bottom: 1px solid #E3E8EF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><div style="flex: 1 1 220px; min-width: 0; padding: 16px 18px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E8EF; border-radius: 12px"><p style="margin: 0 0 10px"><span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #0B6A731F; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #0B6A73">Role</span></p><p style="margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; color: #1A2333">Project manager, Researcher</p></div><div style="flex: 1 1 220px; min-width: 0; padding: 16px 18px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E8EF; border-radius: 12px"><p style="margin: 0 0 10px"><span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #0B6A731F; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #0B6A73">Period</span></p><p style="margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; color: #1A2333">2014 – 2017</p></div><div style="flex: 1 1 220px; min-width: 0; padding: 16px 18px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E3E8EF; border-radius: 12px"><p style="margin: 0 0 10px"><span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #0B6A731F; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #0B6A73">Tech</span></p><p style="margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; color: #1A2333">Broadcast cameras · Kinect RGB-D · ICP · RANSAC</p></div></div>
+<div style="padding: 18px 20px 20px; background: #FFFFFF; border: 1px solid #E3E8EF; border-radius: 12px"><p style="margin: 0 0 10px"><span style="display: inline-block; padding: 4px 10px; border-radius: 6px; background: #0B6A731F; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #0B6A73">Outcome</span></p><div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px"><span style="display: inline-block; padding: 3px 10px; border-radius: 6px; background: #EEF1F5; font-size: 13px; font-weight: 600; color: #0B6A73">Aired on EBS, “Ding Dong Dang Kindergarten”</span></div><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #2A3445"><strong style="color: #1A2333">Cho, H.</strong>, Jung, S.-U., Lee, S., Yoon, Y.-S., Park, S., &amp; Jee, H.-K. (2018). ARStudio: AR broadcasting system based on multiple RGB-D cameras. In <em>2018 International Conference on Information and Communication Technology Convergence (ICTC)</em> (pp. 1140–1143). IEEE. <a href="https://doi.org/10.1109/ICTC.2018.8539673" style="color: #0B6A73; font-weight: 600; text-decoration: none; word-break: break-all">https://doi.org/10.1109/ICTC.2018.8539673</a></p><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #2A3445"><strong style="color: #1A2333">Cho, H.</strong>, Jung, S.-U., &amp; Jee, H.-K. (2017). Real-time interactive AR system for broadcasting. In <em>2017 IEEE Virtual Reality (VR)</em> (pp. 353–354). IEEE. <a href="https://doi.org/10.1109/VR.2017.7892322" style="color: #0B6A73; font-weight: 600; text-decoration: none; word-break: break-all">https://doi.org/10.1109/VR.2017.7892322</a></p></div></div>
+</div>
+</section>
+<main class="doc" style="max-width: 880px; margin: 0 auto; padding: 40px 32px 80px; box-sizing: border-box">
+<figure style="margin: 0 0 8px; display: flex; justify-content: center; background: #F4F6F9; border-radius: 12px; overflow: hidden"><img src="img/home-6.jpg" alt="ARStudio: Real-time Interactive AR System for Broadcasting" style="display: block; width: auto; max-width: 100%; max-height: 460px; height: auto; border: none; border-radius: 0"></figure>
+<h2><span style="color: #0B6A73; margin-right: 10px">01</span>Overview</h2>
+<p>Live TV shows, such as children’s programs, want virtual content that the cast can interact with in real time. Earlier virtual studio systems did not support real-time 3D space recognition or immersive interaction.</p>
+<p>ARStudio perceives the broadcast set with broadcasting cameras and RGB-D cameras, augments interactive 3D content on the real set, and lets the cast interact with it through gestures and collisions, while drastically reducing production costs.</p>
+<h2><span style="color: #0B6A73; margin-right: 10px">02</span>Highlights</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px"><div style="flex: 1 1 220px; min-width: 0; padding: 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; background: #FFFFFF"><p style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 700; color: #0B6A73">01</p><p style="margin: 0 0 6px; font-size: 16px; font-weight: 700; line-height: 1.4; color: #1A2333">Fast multi-camera calibration</p><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3A4556">Merges multiple broadcast cameras and RGB-D cameras into one coordinate system, with a coarse skeleton-based step and a fine ICP step.</p></div><div style="flex: 1 1 220px; min-width: 0; padding: 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; background: #FFFFFF"><p style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 700; color: #0B6A73">02</p><p style="margin: 0 0 6px; font-size: 16px; font-weight: 700; line-height: 1.4; color: #1A2333">3D set recognition</p><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3A4556">Finds the floor, walls and objects of the set from point clouds, so virtual content fits the real space.</p></div><div style="flex: 1 1 220px; min-width: 0; padding: 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; background: #FFFFFF"><p style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 700; color: #0B6A73">03</p><p style="margin: 0 0 6px; font-size: 16px; font-weight: 700; line-height: 1.4; color: #1A2333">Live cast interaction</p><p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3A4556">Gesture recognition and real–virtual collision detection let the cast play with virtual objects on air.</p></div></div>
+<h2><span style="color: #0B6A73; margin-right: 10px">03</span>How it works</h2>
+<figure><img src="img/arstudio-1.jpg" alt="Interactive AR broadcasting system framework"><figcaption>Interactive AR broadcasting system framework</figcaption></figure>
+<ul>
+<li>Multiple camera calibration: calibrates the broadcast and Kinect cameras, and merges multiple camera sets.</li>
+<li>3D set space recognition: recognizes objects from point clouds and estimates their 3D pose.</li>
+<li>Cast interaction: reconstructs a 3D volume mesh and detects real–virtual collisions every frame.</li>
+<li>AR display: combines RGB video and 3D content in real time and sends it to the broadcasting station.</li>
+</ul>
+<h2><span style="color: #0B6A73; margin-right: 10px">04</span>Demo</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 8px">
+<a href="https://www.youtube.com/watch?v=-yly6yyfvNU" style="flex: 1 1 360px; min-width: 0; position: relative; display: block; overflow: hidden; border-radius: 10px; background: #000000; text-decoration: none; color: #FFFFFF"><img src="img/yt--yly6yyfvnu.jpg" alt="Broadcast with ARStudio — video 1" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000000"><span style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" style="flex: none"><circle cx="32" cy="32" r="31" fill="rgba(15, 27, 45, 0.72)" stroke="#FFFFFF" stroke-width="2"></circle><path d="M26 20 L45 32 L26 44 Z" fill="#FFFFFF"></path></svg></span><span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px; background: rgba(15, 27, 45, 0.78); font-size: 14px; font-weight: 600">Broadcast with ARStudio — video 1</span></a>
+<a href="https://www.youtube.com/watch?v=Rj08MtB2rcw" style="flex: 1 1 360px; min-width: 0; position: relative; display: block; overflow: hidden; border-radius: 10px; background: #000000; text-decoration: none; color: #FFFFFF"><img src="img/yt-rj08mtb2rcw.jpg" alt="Broadcast with ARStudio — video 2" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000000"><span style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" style="flex: none"><circle cx="32" cy="32" r="31" fill="rgba(15, 27, 45, 0.72)" stroke="#FFFFFF" stroke-width="2"></circle><path d="M26 20 L45 32 L26 44 Z" fill="#FFFFFF"></path></svg></span><span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px; background: rgba(15, 27, 45, 0.78); font-size: 14px; font-weight: 600">Broadcast with ARStudio — video 2</span></a>
+</div>
+<h2><span style="color: #0B6A73; margin-right: 10px">05</span>Results &amp; impact</h2>
+<ul>
+<li>Applied to “Ding Dong Dang Kindergarten”, EBS’s educational program for children, and broadcast on the public TV channel.</li>
+<li>Enables live filming with interactive 3D content while drastically reducing production costs.</li>
+</ul>
+<h2><span style="color: #0B6A73; margin-right: 10px">06</span>My role</h2>
+<div style="padding: 24px 28px; border-radius: 12px; background: #F4F6F9; border: 1px solid #E3E8EF"><p style="margin: 0; font-size: 17px; font-weight: 700; color: #1A2333">Project manager, Researcher</p><p style="margin: 4px 0 0; font-size: 16px; color: #2A3445">Main contributor of the idea suggestion and research and development of the project</p></div>
+<h2><span style="color: #0B6A73; margin-right: 10px">07</span>Gallery</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px"><figure style="flex: 1 1 360px; min-width: 0; margin: 0"><img src="img/arstudio-0.jpg" alt="(a) Calibrating Kinect and broadcast camera, (b) multiple camera calibration, (c) virtual content synthesis, (d) gesture interaction, (e) broadcast image, (f) virtual objects in different views"><figcaption>(a) Calibrating Kinect and broadcast camera, (b) multiple camera calibration, (c) virtual content synthesis, (d) gesture interaction, (e) broadcast image, (f) virtual objects in different views</figcaption></figure><figure style="flex: 1 1 360px; min-width: 0; margin: 0"><img src="img/arstudio-2.jpg" alt="Calibration: (a) coarse step, (b) fine step with ICP refinement"><figcaption>Calibration: (a) coarse step, (b) fine step with ICP refinement</figcaption></figure><figure style="flex: 1 1 360px; min-width: 0; margin: 0"><img src="img/arstudio-3.jpg" alt="(a) Set space recognition, (b) combining virtual 3D content"><figcaption>(a) Set space recognition, (b) combining virtual 3D content</figcaption></figure><figure style="flex: 1 1 360px; min-width: 0; margin: 0"><img src="img/home-7.jpg" alt="Augmented scene in the EBS studio"><figcaption>Augmented scene in the EBS studio</figcaption></figure></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 56px"><a href="multi-user-ar.html" style="flex: 1 1 260px; min-width: 0; display: block; padding: 16px 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; text-decoration: none; text-align: left; color: #1A2333"><span style="display: block; font-size: 13px; font-weight: 600; color: #0B6A73">← Previous project</span><span style="display: block; margin-top: 4px; font-size: 16px; font-weight: 700">Multi-user AR (2018–2019)</span></a><a href="indoor-3d-ar.html" style="flex: 1 1 260px; min-width: 0; display: block; padding: 16px 20px; box-sizing: border-box; border: 1px solid #E3E8EF; border-radius: 12px; text-decoration: none; text-align: right; color: #1A2333"><span style="display: block; font-size: 13px; font-weight: 600; color: #0B6A73">Next project →</span><span style="display: block; margin-top: 4px; font-size: 16px; font-weight: 700">Indoor 3D AR (2014–2016)</span></a></div>
+</main>
+<footer style="background: #0F1B2D; color: #C9D4E3; padding: 40px 32px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px">
+<span><strong style="color: #FFFFFF">Hyunwoo Cho</strong> · XR / HCI Researcher · <a href="mailto:hyunwoo.cho@adelaide.edu.au" style="color: #C9D4E3">hyunwoo.cho@adelaide.edu.au</a> · <a href="mailto:nonoriri86@gmail.com" style="color: #C9D4E3">nonoriri86@gmail.com</a></span>
+<span>Last updated: November 2026</span>
+</div>
+</footer>
+</div>
+</body>
+</html>
